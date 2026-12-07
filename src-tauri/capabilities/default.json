@@ -1,0 +1,16 @@
+{
+  "identifier": "panel",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "core:window:allow-hide",
+    "core:window:allow-start-dragging",
+    "core:window:allow-set-always-on-top",
+    "autostart:default",
+    "store:allow-load",
+    "store:allow-get",
+    "store:allow-set",
+    "store:allow-save",
+    "window-state:allow-save-window-state"
+  ]
+}
